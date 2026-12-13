@@ -6,10 +6,13 @@
 /**
  * Node modules
  */
-import { GoogleGenerativeAI } from '@google/generative-ai';
+import { GoogleGenAI } from '@google/genai';
 
-const genAI = new GoogleGenerativeAI(import.meta.env.VITE_GEMINI_API_KEY);
+const ai = new GoogleGenAI({
+  apiKey: import.meta.env.VITE_GEMINI_API_KEY,
+});
 
-const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
+const GEMINI_MODEL = import.meta.env.VITE_GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
-export default model;
+export { ai, GEMINI_MODEL };
+export default ai;

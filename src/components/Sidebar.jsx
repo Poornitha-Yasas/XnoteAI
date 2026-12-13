@@ -24,9 +24,8 @@ import { IconBtn } from './Button';
 
 const Sidebar = ({ isSidebarOpen, toggleSidebar }) => {
   // Extract conversations from loader data if it exists.
-  const {
-    conversations: { documents: conversationData },
-  } = useLoaderData() || {};
+  const loaderData = useLoaderData() || {};
+  const conversationData = loaderData.conversations?.documents || [];
 
   // Extract the conversationId from the URL parameters using useParams.
   const { conversationId } = useParams();

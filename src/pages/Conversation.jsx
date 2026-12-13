@@ -27,9 +27,8 @@ const Conversation = () => {
    * Extract the conversation data (title and chats) from the loader data,
    * handling potential undefined values using optional chaining.
    */
-  const {
-    conversation: { title, chats },
-  } = useLoaderData() || {};
+  const loaderData = useLoaderData() || {};
+  const { title = '', chats = [] } = loaderData.conversation || {};
 
   // Retrieve the prompt preloader value using the custom hook.
   const { promptPreloaderValue } = usePromptPreloader();

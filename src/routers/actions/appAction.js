@@ -49,6 +49,10 @@ const userPromptAction = async (formData) => {
     console.log(`Error creating conversation: ${err.message}`);
   }
 
+  if (!conversation) {
+    return null;
+  }
+
   // Generate an AI response based on the user's prompt
   const aiResponse = await getAiResponse(userPrompt);
 
