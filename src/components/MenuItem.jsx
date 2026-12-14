@@ -3,17 +3,24 @@
  * @license Apache-2.0
  */
 
-/**
- * Node modules
- */
 import PropTypes from 'prop-types';
 
-const MenuItem = ({ classes = '', labelText, ...rest }) => {
+import { SvgIcon } from './Icons';
+
+const MenuItem = ({ classes = '', labelText, icon, ...rest }) => {
   return (
     <button
+      type='button'
       className={`menu-item ${classes}`}
       {...rest}
     >
+      {icon && (
+        <SvgIcon
+          name={icon}
+          className='w-[18px] h-[18px] text-light-onSurfaceVariant dark:text-dark-onSurfaceVariant'
+        />
+      )}
+
       <span>{labelText}</span>
 
       <div className='state-layer'></div>
@@ -24,6 +31,7 @@ const MenuItem = ({ classes = '', labelText, ...rest }) => {
 MenuItem.propTypes = {
   classes: PropTypes.string,
   labelText: PropTypes.string,
+  icon: PropTypes.string,
 };
 
 export default MenuItem;

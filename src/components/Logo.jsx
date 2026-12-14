@@ -3,37 +3,31 @@
  * @license Apache-2.0
  */
 
-/**
- * Node modules
- */
 import { Link } from 'react-router-dom';
 import PropTypes from 'prop-types';
 
-/**
- * Assets
- */
 import { logoLight, logoDark } from '../assets/assets';
 
 const Logo = ({ classes = '' }) => {
   return (
     <Link
       to='/'
-      className={`min-w-max max-w-max h-[24px] ${classes}`}
+      className={`inline-flex items-center min-w-max max-w-max h-8 focus:outline-none ${classes}`}
     >
       <img
         src={logoLight}
-        width={133}
-        height={24}
-        alt='xnote logo'
-        className='dark:hidden'
+        width={148}
+        height={32}
+        alt='Xnote AI logo'
+        className='h-8 w-auto dark:hidden'
       />
 
       <img
         src={logoDark}
-        width={133}
-        height={24}
-        alt='xnote logo'
-        className='hidden dark:block'
+        width={148}
+        height={32}
+        alt='Xnote AI logo'
+        className='h-8 w-auto hidden dark:block'
       />
     </Link>
   );

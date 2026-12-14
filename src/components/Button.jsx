@@ -3,12 +3,11 @@
  * @license Apache-2.0
  */
 
-/**
- * Node modules
- */
 import PropTypes from 'prop-types';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+
+import { SvgIcon } from './Icons';
 
 /**
  * Common button
@@ -43,15 +42,22 @@ Button.propTypes = {
  * Icon button
  */
 const IconBtn = ({ classes = '', icon, size = '', children, ...rest }) => {
+  const iconSizeClass =
+    size === 'small' ? 'w-4 h-4' : size === 'large' ? 'w-5 h-5' : 'w-[19px] h-[19px]';
+
   return (
     <motion.button
+      type='button'
       className={`icon-btn ${size} ${classes}`}
       {...rest}
     >
       {children}
 
-      {!children && (
-        <span className='material-symbols-rounded icon'>{icon}</span>
+      {!children && icon && (
+        <SvgIcon
+          name={icon}
+          className={iconSizeClass}
+        />
       )}
 
       <div className='state-layer'></div>
@@ -76,7 +82,11 @@ const ExtendedFab = ({ href, text, classes = '', ...rest }) => {
       className={`extended-fab ${classes}`}
       {...rest}
     >
-      <span className='material-symbols-rounded'>add</span>
+      <SvgIcon
+        name='add'
+        className='w-[18px] h-[18px]'
+        strokeWidth={2.2}
+      />
 
       <span className='truncate'>{text}</span>
 

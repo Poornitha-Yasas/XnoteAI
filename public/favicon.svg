@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="xnote-pfav-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="52%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="xnote-pfav-ring" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E9D5FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#xnote-pfav-bg)"/>
+  <path d="M23.5 18.5H40.5C47.4 18.5 52.5 23.6 52.5 30.2C52.5 36.8 47.4 41.9 40.5 41.9H34.8L38.3 46.8C39.2 48.1 37.8 49.7 36.4 49L21.9 41.4C15.9 40.5 11.5 35.9 11.5 30.2C11.5 23.6 16.6 18.5 23.5 18.5Z" stroke="url(#xnote-pfav-ring)" stroke-width="3.6" stroke-linejoin="round"/>
+  <circle cx="25.5" cy="30.2" r="3.2" fill="#FFFFFF"/>
+  <circle cx="38.5" cy="30.2" r="3.2" fill="#F5D0FE"/>
+  <path d="M51 11L52.3 14.2L55.5 15.5L52.3 16.8L51 20L49.7 16.8L46.5 15.5L49.7 14.2L51 11Z" fill="#F5D0FE"/>
+</svg>

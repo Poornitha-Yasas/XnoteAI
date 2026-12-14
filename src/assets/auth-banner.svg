@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ab-base" x1="0" y1="0" x2="960" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13092B"/>
+      <stop offset="48%" stop-color="#22104B"/>
+      <stop offset="100%" stop-color="#0D0620"/>
+    </linearGradient>
+    <radialGradient id="ab-glow-1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 280) rotate(45) scale(520 460)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ab-glow-2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 720) rotate(-30) scale(480 420)">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ab-glow-3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 1080) rotate(90) scale(360 560)">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#13092B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ab-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ab-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5D0FE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="ab-wave-1" x1="0" y1="420" x2="960" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#E879F9" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="ab-orb" x1="420" y1="220" x2="540" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5D0FE"/>
+      <stop offset="45%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <pattern id="ab-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#E9D5FF" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Deep purple canvas -->
+  <rect width="960" height="1200" fill="url(#ab-base)"/>
+  <rect width="960" height="1200" fill="url(#ab-dots)"/>
+
+  <!-- Atmospheric purple aurora glows -->
+  <rect width="960" height="1200" fill="url(#ab-glow-1)"/>
+  <rect width="960" height="1200" fill="url(#ab-glow-2)"/>
+  <rect width="960" height="1200" fill="url(#ab-glow-3)"/>
+
+  <!-- Geometric orbital rings -->
+  <g stroke="#D8B4FE" stroke-opacity="0.16" stroke-width="1.2">
+    <circle cx="480" cy="430" r="180"/>
+    <circle cx="480" cy="430" r="280" stroke-dasharray="6 10"/>
+    <circle cx="480" cy="430" r="390" stroke-opacity="0.1"/>
+    <ellipse cx="480" cy="430" rx="440" ry="165" transform="rotate(-18 480 430)" stroke="#E879F9" stroke-opacity="0.2"/>
+    <ellipse cx="480" cy="430" rx="420" ry="150" transform="rotate(22 480 430)" stroke="#A78BFA" stroke-opacity="0.16"/>
+  </g>
+
+  <!-- Luminous flowing vector ribbon waves -->
+  <path d="M-80 650 C140 520, 320 790, 560 630 C760 495, 860 560, 1040 460" stroke="url(#ab-wave-1)" stroke-width="2.5" fill="none"/>
+  <path d="M-80 690 C170 570, 350 830, 590 675 C785 550, 880 600, 1040 520" stroke="#C084FC" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
+  <path d="M-80 735 C200 630, 380 865, 625 720 C810 610, 900 645, 1040 580" stroke="#A855F7" stroke-opacity="0.16" stroke-width="1.2" fill="none"/>
+
+  <!-- Central radiant Xnote AI core orb -->
+  <g transform="translate(480 300)">
+    <circle r="76" fill="#A855F7" fill-opacity="0.14"/>
+    <circle r="54" fill="url(#ab-orb)"/>
+    <path d="M-14 -14H14C23.5 -14 30 -7.2 30 1.4C30 10 23.5 16.8 14 16.8H5.5L10.4 23.6C11.6 25.3 9.7 27.5 7.8 26.5L-11.5 16.2C-19.6 15 -26 8.9 -26 1.4C-26 -7.2 -19.5 -14 -14 -14Z" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round" fill="none"/>
+    <circle cx="-7" cy="1.4" r="3.4" fill="#FFFFFF"/>
+    <circle cx="11" cy="1.4" r="3.4" fill="#F5D0FE"/>
+  </g>
+
+  <!-- Floating glassmorphic AI conversation card 1 -->
+  <g transform="translate(115 470)">
+    <rect width="460" height="168" rx="26" fill="url(#ab-card)" stroke="url(#ab-stroke)" stroke-width="1.5"/>
+    <circle cx="44" cy="46" r="18" fill="#A855F7" fill-opacity="0.35" stroke="#E9D5FF" stroke-opacity="0.45"/>
+    <circle cx="40" cy="46" r="2.6" fill="#FFFFFF"/>
+    <circle cx="48" cy="46" r="2.6" fill="#F5D0FE"/>
+    <rect x="78" y="34" width="150" height="11" rx="5.5" fill="#F5F3FF" fill-opacity="0.88"/>
+    <rect x="78" y="54" width="96" height="8" rx="4" fill="#D8B4FE" fill-opacity="0.45"/>
+    <rect x="28" y="88" width="388" height="10" rx="5" fill="#EDE9FE" fill-opacity="0.28"/>
+    <rect x="28" y="110" width="332" height="10" rx="5" fill="#EDE9FE" fill-opacity="0.22"/>
+    <rect x="28" y="132" width="220" height="10" rx="5" fill="#C084FC" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Floating glassmorphic AI code & insight card 2 -->
+  <g transform="translate(390 676)">
+    <rect width="455" height="186" rx="26" fill="url(#ab-card)" stroke="url(#ab-stroke)" stroke-width="1.5"/>
+    <rect x="28" y="26" width="92" height="24" rx="12" fill="#9333EA" fill-opacity="0.42" stroke="#D8B4FE" stroke-opacity="0.4"/>
+    <rect x="44" y="34" width="60" height="8" rx="4" fill="#F5F3FF" fill-opacity="0.9"/>
+    <circle cx="408" cy="38" r="5" fill="#E879F9"/>
+    <circle cx="388" cy="38" r="5" fill="#A855F7"/>
+    <circle cx="368" cy="38" r="5" fill="#6D28D9"/>
+    <!-- Stylized code lines -->
+    <rect x="28" y="74" width="130" height="10" rx="5" fill="#E879F9" fill-opacity="0.72"/>
+    <rect x="170" y="74" width="160" height="10" rx="5" fill="#F5F3FF" fill-opacity="0.35"/>
+    <rect x="52" y="100" width="225" height="10" rx="5" fill="#C4B5FD" fill-opacity="0.55"/>
+    <rect x="290" y="100" width="98" height="10" rx="5" fill="#A855F7" fill-opacity="0.5"/>
+    <rect x="52" y="126" width="175" height="10" rx="5" fill="#EDE9FE" fill-opacity="0.35"/>
+    <rect x="28" y="152" width="95" height="10" rx="5" fill="#E879F9" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Floating mini status pill -->
+  <g transform="translate(612 418)">
+    <rect width="232" height="58" rx="29" fill="url(#ab-card)" stroke="url(#ab-stroke)" stroke-width="1.4"/>
+    <circle cx="34" cy="29" r="9" fill="#C084FC" fill-opacity="0.3"/>
+    <circle cx="34" cy="29" r="4.5" fill="#E879F9"/>
+    <rect x="56" y="20" width="118" height="8" rx="4" fill="#F5F3FF" fill-opacity="0.82"/>
+    <rect x="56" y="34" width="84" height="6" rx="3" fill="#D8B4FE" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Crisp 4-point AI sparkles -->
+  <g fill="#F5D0FE">
+    <path d="M188 186 L193 200 L207 205 L193 210 L188 224 L183 210 L169 205 L183 200 Z" fill-opacity="0.85"/>
+    <path d="M775 210 L781 227 L798 233 L781 239 L775 256 L769 239 L752 233 L769 227 Z" fill-opacity="0.9"/>
+    <path d="M236 792 L240 803 L251 807 L240 811 L236 822 L232 811 L221 807 L232 803 Z" fill-opacity="0.72"/>
+    <path d="M812 574 L815 582 L823 585 L815 588 L812 596 L809 588 L801 585 L809 582 Z" fill-opacity="0.65"/>
+  </g>
+
+  <!-- Subtle bottom vignette for crisp overlay headline legibility -->
+  <linearGradient id="ab-vignette" x1="0" y1="860" x2="0" y2="1200" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#0D0620" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#0B051A" stop-opacity="0.88"/>
+  </linearGradient>
+  <rect y="860" width="960" height="340" fill="url(#ab-vignette)"/>
+</svg>
